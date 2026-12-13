@@ -1,0 +1,15 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "accounting-de-marketplace",
+  "description": "Kleiner Einzel-Marketplace: Accounting DE",
+  "owner": {
+    "name": "Your Organization"
+  },
+  "plugins": [
+    {
+      "name": "accounting-de",
+      "description": "Unterstützt vorbereitende Buchhaltungs-, Rechnungs- und Monatsabschlussprozesse nach deutschem Kontext.",
+      "source": "./plugins/accounting-de"
+    }
+  ]
+}
